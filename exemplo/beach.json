@@ -1,0 +1,10 @@
+{
+  "people": 3,
+  "distance_km": 24,
+  "mode": "car",
+  "uv_index": 8,
+  "arrival_hour": 10,
+  "departure_hour": 16,
+  "umbrella_price": 15,
+  "parking_price": 12
+}
